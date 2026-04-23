@@ -1,0 +1,27 @@
+{
+  "name": "context_artist",
+  "version": "1.0.0",
+  "description": "Trying to build good context for local LLMs.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@fastify/multipart": "^9.4.0",
+    "@fastify/static": "^9.1.1",
+    "@fastify/websocket": "^11.2.0",
+    "better-sqlite3": "^12.9.0",
+    "chart.js": "^4.5.1",
+    "esbuild": "^0.28.0",
+    "exit-hook": "^5.1.0",
+    "fastify": "^5.8.4",
+    "lit": "^3.3.2",
+    "ollama": "^0.6.3"
+  }
+}
