@@ -274,9 +274,9 @@ this)
 
 ## Data Storage
 
-All data is stored in `ctxart.db` (SQLite, `better-sqlite3`) in the project
-root. The database is created automatically on first run. Back it up by copying
-the file.
+All data is stored in `/path/to/ctxart.db` (SQLite, `better-sqlite3`). You can
+select the path on load, or by passing `--db /path/to/ctxart.db`. Back it up by
+copying the file.
 
 ---
 
@@ -286,5 +286,4 @@ The server compiles `.ts` files on-the-fly with esbuild — no build step needed
 Edit files in `src/ui/app/` and reload the browser. The UI is built with
 [Lit](https://lit.dev) web components.
 
-To add a new component, create `src/ui/app/components/ctx-my-thing.ts` and
-import it in `src/ui/app/main.ts`.
+To add a new component, create `src/ui/app/components/ctx-my-thing.ts`.
